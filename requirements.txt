@@ -1,6 +1,19 @@
+# Google Calendar
 google-api-python-client
 google-auth-oauthlib
 google-auth-httplib2
-pandas
-streamlit
-google-generativeai
+
+# Configuración y modelos
+pydantic-settings
+python-dotenv
+
+# Logging
+structlog
+
+# Para la capa de IA (próximos pasos)
+openai
+langchain-openai
+
+# Opcionales útiles
+httpx
+schedule   # Para scheduler simple cada minuto
